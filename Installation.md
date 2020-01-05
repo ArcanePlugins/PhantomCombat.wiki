@@ -1,6 +1,6 @@
 1. **Download** the plugin off of [the spigot page](https://www.spigotmc.org/resources/%E2%9A%94-phantomcombat-%E2%9A%94-enhance-your-combat-experience.74060/)
 2. If your server is running, use the **/stop** command to stop your server.
-3. Move the downloaded plugin .jar file to **/plugins/** folder.
-4. Start the server to generate the configuration files.
-5. If you wish to edit the settings, messages or data, you may do so. It will take effect shortly after you save the file.
+3. **Move **the downloaded plugin .jar file to **/plugins/** folder.
+4. **Start the server** to g**enerate the configuration files**.
+5. If you wish to **edit the settings, messages or data**, you may do so. It will take effect shortly after you save the file.
 6. Installation complete! Have fun :)
