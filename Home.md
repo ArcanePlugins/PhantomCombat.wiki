@@ -9,4 +9,4 @@ Feel free to contact me on SpigotMC if you have any questions or issues. :)
 ***
 
 # Index
-[installation](https://github.com/lokka30/PhantomCombat/wiki/Installation)
+[Installing the plugin](https://github.com/lokka30/PhantomCombat/wiki/Installation)
