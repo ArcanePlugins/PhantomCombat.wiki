@@ -1,6 +1,4 @@
-# Welcome to the PhantomCombat wiki!
-
-***
+### Welcome to the PhantomCombat wiki!
 
 **Work in progress.**
 I'll be working on this after I get some new features sorted out.
