@@ -10,3 +10,5 @@ Feel free to contact me on SpigotMC if you have any questions or issues. :)
 
 # Index
 [Installing the plugin](https://github.com/lokka30/PhantomCombat/wiki/Installation)
+[Commands](https://github.com/lokka30/PhantomCombat/wiki/Commands)
+[Permissions](https://github.com/lokka30/PhantomCombat/wiki/Permissions)
